@@ -62,7 +62,7 @@ const CONFIG = {
   seo: {
     title: 'Haotian Liu | AI Research',
     description:
-      'Haotian Liu is a Software Engineering undergraduate at Xiamen University researching LLM agents, multimodal models, and AI for software engineering and HCI.',
+      'Haotian Liu is a Software Engineering undergraduate at Xiamen University researching multimodal LLM agents, software engineering, and natural language processing.',
     imageURL: '',
   },
   social: {
